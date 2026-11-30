@@ -1,0 +1,244 @@
+===== #01 ===== 
+C:\dojo
+===== #02 ===== 
+DESKTOP-4O4LCQ8
+desktop-4o4lcq8\ali
+===== #03 ===== 
+mkdir C:\dojo\logs\old C:\dojo\backup 
+ Volume in drive C has no label.
+ Volume Serial Number is 1A49-DABC
+
+ Directory of C:\dojo\logs
+
+11/30/2026  07:14 PM    <DIR>          .
+11/30/2026  07:14 PM    <DIR>          ..
+11/18/2026  09:12 PM             1,071 app.log
+11/30/2026  07:14 PM    <DIR>          old
+               1 File(s)          1,071 bytes
+               3 Dir(s)  46,447,095,808 bytes free
+ Volume in drive C has no label.
+ Volume Serial Number is 1A49-DABC
+
+ Directory of C:\dojo
+
+11/30/2026  07:14 PM    <DIR>          .
+11/30/2026  07:14 PM    <DIR>          backup
+11/30/2026  07:11 PM    <DIR>          evidence
+11/30/2026  07:14 PM    <DIR>          logs
+11/18/2026  09:13 PM                51 scores.txt
+               1 File(s)             51 bytes
+               4 Dir(s)  46,447,091,712 bytes free
+===== #04 ===== 
+dojo started
+19:15:30.93
+===== #05 ===== 
+C:\Windows\System32\PING.EXE
+===== #06 ===== 
+   IPv4 Address. . . . . . . . . . . : 192.168.18.131(Preferred) 
+   Default Gateway . . . . . . . . . : 192.168.18.2
+   DNS Servers . . . . . . . . . . . : 192.168.18.2
+===== #07 ===== 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+System Idle Process              0 Services                   0          8 K
+System                           4 Services                   0        164 K
+Registry                        96 Services                   0     20,972 K
+smss.exe                       412 Services                   0      1,700 K
+csrss.exe                      580 Services                   0      7,304 K
+wininit.exe                    660 Services                   0     10,140 K
+csrss.exe                      668 Console                    1     10,584 K
+winlogon.exe                   732 Console                    1     15,772 K
+services.exe                   804 Services                   0     12,008 K
+lsass.exe                      824 Services                   0     28,328 K
+svchost.exe                    948 Services                   0     35,784 K
+fontdrvhost.exe                976 Console                    1      5,312 K
+fontdrvhost.exe                984 Services                   0      5,000 K
+svchost.exe                    516 Services                   0     17,796 K
+svchost.exe                    888 Services                   0     12,972 K
+dwm.exe                        780 Console                    1     82,460 K
+svchost.exe                   1080 Services                   0     10,284 K
+svchost.exe                   1088 Services                   0     20,888 K
+svchost.exe                   1152 Services                   0      7,496 K
+svchost.exe                   1216 Services                   0     15,864 K
+svchost.exe                   1236 Services                   0     13,968 K
+svchost.exe                   1316 Services                   0     17,128 K
+svchost.exe                   1328 Services                   0     14,480 K
+svchost.exe                   1348 Services                   0     10,164 K
+svchost.exe                   1400 Services                   0     10,216 K
+svchost.exe                   1464 Services                   0     13,732 K
+svchost.exe                   1492 Services                   0     20,636 K
+svchost.exe                   1572 Services                   0      8,316 K
+svchost.exe                   1592 Services                   0     24,556 K
+svchost.exe                   1656 Services                   0     18,884 K
+svchost.exe                   1664 Services                   0     12,196 K
+svchost.exe                   1672 Services                   0      7,924 K
+Memory Compression            1828 Services                   0     45,060 K
+svchost.exe                   1868 Services                   0     11,632 K
+svchost.exe                   1912 Services                   0     11,760 K
+svchost.exe                   1948 Services                   0     10,236 K
+svchost.exe                   1996 Services                   0      9,488 K
+svchost.exe                   1184 Services                   0     11,676 K
+svchost.exe                   2088 Services                   0     19,088 K
+svchost.exe                   2148 Services                   0     10,760 K
+svchost.exe                   2236 Services                   0     11,652 K
+svchost.exe                   2328 Services                   0     12,648 K
+svchost.exe                   2380 Services                   0     10,448 K
+svchost.exe                   2448 Services                   0     22,792 K
+svchost.exe                   2484 Services                   0     13,584 K
+svchost.exe                   2512 Services                   0     17,436 K
+spoolsv.exe                   2580 Services                   0     20,744 K
+audiodg.exe                   2592 Services                   0     15,892 K
+svchost.exe                   2700 Services                   0     23,856 K
+svchost.exe                   2764 Services                   0     11,048 K
+svchost.exe                   2984 Services                   0     66,220 K
+svchost.exe                   2992 Services                   0     15,768 K
+svchost.exe                   3012 Services                   0     18,236 K
+svchost.exe                   2124 Services                   0     12,828 K
+VGAuthService.exe              704 Services                   0     15,288 K
+svchost.exe                   2228 Services                   0      7,856 K
+svchost.exe                   2116 Services                   0     22,972 K
+vmtoolsd.exe                  2892 Services                   0     26,376 K
+wlms.exe                      2792 Services                   0      5,108 K
+svchost.exe                   3104 Services                   0     23,840 K
+svchost.exe                   3140 Services                   0     11,532 K
+dllhost.exe                   3864 Services                   0     18,480 K
+svchost.exe                   4000 Services                   0     20,572 K
+svchost.exe                   4008 Services                   0    120,672 K
+WmiPrvSE.exe                  4072 Services                   0     21,836 K
+msdtc.exe                     4152 Services                   0     14,136 K
+svchost.exe                   4160 Services                   0     12,120 K
+AggregatorHost.exe            4432 Services                   0     11,376 K
+vm3dservice.exe               4920 Services                   0      9,936 K
+svchost.exe                   4976 Services                   0     15,224 K
+vm3dservice.exe               5052 Console                    1     10,232 K
+sihost.exe                    4544 Console                    1     49,352 K
+svchost.exe                   1336 Console                    1     21,852 K
+svchost.exe                   4608 Console                    1     11,008 K
+svchost.exe                   4772 Console                    1     41,200 K
+taskhostw.exe                 1108 Console                    1     18,508 K
+svchost.exe                   4780 Services                   0     27,124 K
+svchost.exe                   5320 Services                   0     20,016 K
+explorer.exe                  5444 Console                    1    290,776 K
+ShellHost.exe                 5480 Console                    1     41,936 K
+svchost.exe                   5596 Services                   0     14,480 K
+svchost.exe                   5676 Services                   0     10,224 K
+svchost.exe                   5796 Services                   0      9,064 K
+svchost.exe                   5828 Services                   0     14,148 K
+CrossDeviceResume.exe         5920 Console                    1     47,172 K
+smartscreen.exe               6004 Console                    1     12,828 K
+svchost.exe                   6060 Console                    1     28,820 K
+SearchHost.exe                6196 Console                    1    126,860 K
+StartMenuExperienceHost.e     6252 Console                    1    140,940 K
+RuntimeBroker.exe             6376 Console                    1     44,324 K
+svchost.exe                   6492 Console                    1     28,936 K
+WmiPrvSE.exe                  6772 Services                   0     37,420 K
+msedgewebview2.exe            6852 Console                    1    116,680 K
+msedgewebview2.exe            7040 Console                    1     13,052 K
+svchost.exe                   7124 Services                   0     18,152 K
+msedgewebview2.exe            7528 Console                    1     42,904 K
+msedgewebview2.exe            7536 Console                    1     38,012 K
+msedgewebview2.exe            7796 Console                    1     21,072 K
+msedgewebview2.exe            7888 Console                    1     93,236 K
+svchost.exe                   5768 Services                   0     26,728 K
+svchost.exe                   7548 Services                   0     10,844 K
+ctfmon.exe                    2972 Console                    1     32,428 K
+svchost.exe                   7012 Services                   0     10,092 K
+SecurityHealthSystray.exe     8568 Console                    1     13,984 K
+SecurityHealthService.exe     8564 Services                   0     23,784 K
+vmtoolsd.exe                  9208 Console                    1     23,536 K
+SearchIndexer.exe             8088 Services                   0     23,160 K
+OneDrive.exe                  3696 Console                    1     89,188 K
+MicrosoftEdgeUpdate.exe       2112 Services                   0      3,084 K
+taskhostw.exe                 1624 Console                    1     10,008 K
+RuntimeBroker.exe             7960 Console                    1     14,776 K
+cmd.exe                       8132 Console                    1      8,192 K
+conhost.exe                   8016 Console                    1     10,556 K
+OpenConsole.exe               9848 Console                    1     16,384 K
+WindowsTerminal.exe           3936 Console                    1     92,844 K
+svchost.exe                  10032 Services                   0     31,256 K
+svchost.exe                   9980 Services                   0     14,516 K
+svchost.exe                  10008 Services                   0     16,216 K
+MoUsoCoreWorker.exe           9752 Services                   0     38,012 K
+svchost.exe                   9608 Services                   0     22,304 K
+svchost.exe                   9760 Services                   0     14,580 K
+svchost.exe                   1112 Services                   0     61,964 K
+svchost.exe                   3908 Services                   0     50,256 K
+WmiPrvSE.exe                  3512 Services                   0     15,440 K
+svchost.exe                   4416 Services                   0      9,644 K
+MsMpEng.exe                   7544 Services                   0    263,632 K
+MpDefenderCoreService.exe     9812 Services                   0     28,124 K
+ShellExperienceHost.exe       2884 Console                    1     80,968 K
+RuntimeBroker.exe             9932 Console                    1     27,160 K
+DefenderSessionHelper.exe     5468 Console                    1      6,516 K
+NisSrv.exe                    5128 Services                   0     15,992 K
+SnippingTool.exe              6472 Console                    1     88,276 K
+svchost.exe                   1052 Console                    1     28,068 K
+svchost.exe                   7052 Services                   0     25,092 K
+svchost.exe                   6372 Services                   0      7,680 K
+svchost.exe                   8536 Services                   0     11,812 K
+svchost.exe                    800 Services                   0     17,068 K
+tasklist.exe                  6608 Console                    1     12,344 K
+
+---------- C:\DOJO\PROCS.TXT: 141
+===== #09 ===== 
+ERROR disk quota exceeded for user1 
+ERROR disk quota exceeded for user2 
+ERROR disk quota exceeded for user3 
+ERROR disk quota exceeded for user4 
+ERROR disk quota exceeded for user5 
+ERROR disk quota exceeded for user6 
+ERROR disk quota exceeded for user7 
+===== #10 ===== 
+11
+===== #11 ===== 
+ Volume in drive C has no label.
+ Volume Serial Number is 1A49-DABC
+
+ Directory of C:\dojo\logs
+
+11/18/2026  09:12 PM             1,071 app.log
+               1 File(s)          1,071 bytes
+
+ Directory of C:\dojo\backup
+
+11/18/2026  09:12 PM             1,071 app.log
+               1 File(s)          1,071 bytes
+               0 Dir(s)  46,094,897,152 bytes free
+===== #12 ===== 
+File Not Found
+===== #13 ===== 
+gateway OK 
+===== #13 corrected ===== 
+gateway OK 
+===== #14 ===== 
+1:INFO user1 login ok 
+10:INFO user10 login ok 
+11:INFO user11 login ok 
+12:INFO user12 login ok 
+13:INFO user13 login ok 
+14:INFO user14 login ok 
+15:INFO user15 login ok 
+16:INFO user16 login ok 
+17:INFO user17 login ok 
+18:INFO user18 login ok 
+19:INFO user19 login ok 
+31:ERROR disk quota exceeded for user1 
+38:WARN slow response for user1 
+===== #15 ===== 
+95 aidos
+88 dana
+79 timur
+72 zarina
+61 bekzat
+===== #08 ===== 
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+Notepad.exe                   8388 Console                    1    119,184 K
+Notepad.exe                   4180 Console                    1     18,120 K
+SUCCESS: The process with PID 4180 has been terminated.
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+Notepad.exe                   8388 Console                    1    118,528 K

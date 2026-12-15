@@ -1,0 +1,63 @@
+Lab 9 — CMD help evidence
+Platform: Windows 10, cmd.exe
+Prompt shown in the captured session: C:\Users\saleemsald>
+
+============================================================
+1) Command: dir /?
+============================================================
+
+Displays a list of files and subdirectories in a directory.
+
+DIR [drive:][path][filename] [/A[[:]attributes]] [/B] [/C] [/D] [/L] [/N]
+    [/O[[:]sortorder]] [/P] [/Q] [/R] [/S] [/T[[:]timefield]] [/W] [/X] [/4]
+
+/S          Displays files in specified directory and all subdirectories.
+/A          Displays files with specified attributes.
+            Attributes include D (directories), H (hidden), R (read-only),
+            S (system), and other supported flags.
+
+The captured help also listed /B, /C, /D, /L, /N, /O, /P, /Q, /R, /T,
+/W, /X, and /4.
+
+Closest PowerShell equivalent:
+    Get-ChildItem
+
+============================================================
+2) Command: type /?
+============================================================
+
+Displays the contents of a text file or files.
+
+TYPE [drive:][path]filename
+
+Closest PowerShell equivalent:
+    Get-Content
+
+============================================================
+3) Command: find /?
+============================================================
+
+Searches for a text string in a file or files.
+
+FIND [/V] [/C] [/N] [/I] [/OFF[LINE]] "string"
+    [[drive:][path]filename[ ...]]
+
+/V          Displays all lines NOT containing the specified string.
+/C          Displays only the count of lines containing the string.
+/N          Displays line numbers with the displayed lines.
+/I          Ignores the case of characters when searching.
+/OFF[LINE]  Do not skip files with offline attribute set.
+
+Closest PowerShell equivalent:
+    Select-String
+
+============================================================
+Comparison notes
+============================================================
+
+CMD's built-in help is requested by appending /? to the command name.
+The output is a concise syntax-and-switch reference. PowerShell uses
+Get-Help and supports more focused views, for example -Full,
+-Examples, and -Parameter. The PowerShell equivalents above are
+functional counterparts, not claims that the two shells have identical
+syntax or output.

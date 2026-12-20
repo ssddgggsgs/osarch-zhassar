@@ -1,6 +1,5 @@
 # lab 10 - the fleet report
 
-pair:   driver first half: zhassar
 machine: DESKTOP-UPCBOTF (windows 10 home)
 date: 20.12.2026
 
